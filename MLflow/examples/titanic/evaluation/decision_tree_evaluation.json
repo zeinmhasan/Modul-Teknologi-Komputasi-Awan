@@ -1,0 +1,26 @@
+{
+  "model_key": "decision_tree",
+  "run_id": "2cfee84ad83b43ec8767b5434fb57810",
+  "best_params": {
+    "criterion": "entropy",
+    "max_depth": 5,
+    "min_samples_split": 10
+  },
+  "cv_best_f1_score": 0.6970654396728015,
+  "metrics": {
+    "score": 0.8407643312101911,
+    "true_negatives": 84,
+    "false_positives": 8,
+    "false_negatives": 17,
+    "true_positives": 48,
+    "example_count": 157,
+    "accuracy_score": 0.8407643312101911,
+    "recall_score": 0.7384615384615385,
+    "precision_score": 0.8571428571428571,
+    "f1_score": 0.7933884297520661,
+    "log_loss": 1.037634333908407,
+    "roc_auc": 0.8836956521739131,
+    "precision_recall_auc": 0.8393895310242692,
+    "pr_auc/v0.0.1": 0.741247287744103
+  }
+}

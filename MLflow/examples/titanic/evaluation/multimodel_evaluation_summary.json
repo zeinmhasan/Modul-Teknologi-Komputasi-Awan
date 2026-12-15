@@ -1,0 +1,30 @@
+[
+  {
+    "model":"decision_tree",
+    "run_id":"2cfee84ad83b43ec8767b5434fb57810",
+    "is_champion":true,
+    "best_params":"{\"criterion\": \"entropy\", \"max_depth\": 5, \"min_samples_split\": 10}",
+    "cv_best_f1_score":0.6970654397,
+    "accuracy_score":0.8407643312,
+    "f1_score":0.7933884298,
+    "precision_score":0.8571428571,
+    "recall_score":0.7384615385,
+    "roc_auc":0.8836956522,
+    "log_loss":1.0376343339,
+    "pr_auc_custom":0.7412472877
+  },
+  {
+    "model":"random_forest",
+    "run_id":"c1e92f142e6e4a48ac5413f61af80e2e",
+    "is_champion":false,
+    "best_params":"{\"max_depth\": 10, \"min_samples_split\": 5, \"n_estimators\": 100}",
+    "cv_best_f1_score":0.7149385686,
+    "accuracy_score":0.8280254777,
+    "f1_score":0.7768595041,
+    "precision_score":0.8392857143,
+    "recall_score":0.7230769231,
+    "roc_auc":0.8843645485,
+    "log_loss":0.3996884921,
+    "pr_auc_custom":0.7215178134
+  }
+]

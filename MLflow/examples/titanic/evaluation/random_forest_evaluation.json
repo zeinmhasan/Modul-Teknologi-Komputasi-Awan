@@ -1,0 +1,26 @@
+{
+  "model_key": "random_forest",
+  "run_id": "c1e92f142e6e4a48ac5413f61af80e2e",
+  "best_params": {
+    "max_depth": 10,
+    "min_samples_split": 5,
+    "n_estimators": 100
+  },
+  "cv_best_f1_score": 0.7149385686277062,
+  "metrics": {
+    "score": 0.8280254777070064,
+    "true_negatives": 83,
+    "false_positives": 9,
+    "false_negatives": 18,
+    "true_positives": 47,
+    "example_count": 157,
+    "accuracy_score": 0.8280254777070064,
+    "recall_score": 0.7230769230769231,
+    "precision_score": 0.8392857142857143,
+    "f1_score": 0.7768595041322314,
+    "log_loss": 0.399688492062396,
+    "roc_auc": 0.8843645484949834,
+    "precision_recall_auc": 0.8845480946676014,
+    "pr_auc/v0.0.1": 0.7215178133967942
+  }
+}
